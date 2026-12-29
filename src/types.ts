@@ -44,7 +44,7 @@ export interface ResolveCommandOptions {
    * converted to each agent's own flag and unit.
    *
    * Applied to npm, pnpm, bun, deno, nub and upm on commands that resolve versions.
-   * Ignored for yarn, aube and pnpm@6, which have no CLI flag for it.
+   * Ignored for yarn, aube, pnpm@6 and vlt, which have no CLI flag for it.
    */
   minimumReleaseAge?: number
   /**
